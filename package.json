@@ -1,0 +1,9 @@
+{
+  "name": "spacerz-mint",
+  "version": "1.0.0",
+  "description": "Bot mint Spacerz (Robinhood Chain) - jalan sendiri di Termux",
+  "main": "mint.js",
+  "scripts": { "latihan": "node mint.js", "mint": "node mint.js" },
+  "dependencies": { "ethers": "^6.13.0" },
+  "license": "MIT"
+}
